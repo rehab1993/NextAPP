@@ -1,8 +1,15 @@
-
+import AddArticleForm from './AddArticleForm'
 
 const AdminPage = () => {
+  
   return (
-    <div>AdminPage</div>
+    <div>
+      <div>
+        <h2>Add New Article </h2>
+        <AddArticleForm />
+
+      </div>
+    </div>
   )
 }
 

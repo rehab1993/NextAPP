@@ -1,8 +1,12 @@
+interface SearchArticleProps{
+  searchParams: {searchText:string}
+}
 
-
-const SearchPage = () => {
+const SearchPage = ({searchParams}:SearchArticleProps) => {
   return (
-    <div>SearchPage</div>
+    <div>
+      <h1>Search text is {searchParams.searchText}</h1>
+    </div>
   )
 }
 
